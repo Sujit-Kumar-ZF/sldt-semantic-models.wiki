@@ -1,4 +1,5 @@
 *** CHANGES SUGGESTED ***
+
 ![image](https://user-images.githubusercontent.com/110388121/183378603-4fb16d7d-1297-4792-8981-bba755975a56.png)
 ![image](https://user-images.githubusercontent.com/110388121/183378739-d012a55f-0fa9-40e0-af58-f2e15dec68e8.png)
 
@@ -9,12 +10,17 @@
 5. Note missing in which software I write a ttl model. (Word....)
 6. Description missing for fast modeling Navigation window cannot be hidden.
 
+
 *** DOCUMENTATION START ***
 
 BAMM method documentation, tool and training
 
 Slide Set: BAMM Introduction
-![image](https://user-images.githubusercontent.com/105782625/188820400-06fff8b7-d611-4657-a908-3b3061272746.png)
+
+
+[BAMM-Modeling-Catena-X.pptx](https://github.com/Sujit-Kumar-ZF/sldt-semantic-models/files/9503898/BAMM-Modeling-Catena-X.pptx)
+
+
 BAMM Modeling methodology Digital Twins
 Introduction
 A [Digital Twin](https://confluence.catena-x.net/pages/viewpage.action?pageId=10389749) System forms the basis for comprehensive digitization of production and logistics by gradually creating consistent data homogeneity and interoperability.
