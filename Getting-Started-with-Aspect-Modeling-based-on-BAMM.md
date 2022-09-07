@@ -132,15 +132,16 @@ For the :speedLimitWarning we need to define our own :speedLimitWarningCharacter
 
 **Characteristics in Movement.ttl**
 
-> :speedLimitWarningCharacteristic a bamm-c:Enumeration;  
- 
->     bamm:name "speedLimitWarningCharacteristic"@en;
+> :speedLimitWarningCharacteristic a bamm-c:Enumeration;   
 
->     bamm:description "Possible values for a speed limit warning, with the following meaning: green - under speed limit, yellow - at speed limit, red - over speed limit."@en;
-
->     bamm:dataType xsd:string;
-
->     bamm-c:values ("green" "yellow" "red") .
+> >     bamm:name "speedLimitWarningCharacteristic"@en;
+> > 	
+> >     bamm:description "Possible values for a speed limit warning, with the following meaning: green - under speed limit, yellow - at speed limit, red - over speed limit."@en;
+> > 	
+> >     bamm:dataType xsd:string;
+> > 	
+> >     bamm-c:values ("green" "yellow" "red") .
+> 	
 
 
 The most generic way of defining a Characteristic would have been to write ":speedLimitWarningCharacteristic a bamm:Characteristic" . But we already know that the value of our speed limit warning will come from a list of predefined possible values. In BAMM there is already the special Characteristic called Enumeration for the cases where you can state the possible values. This is also the reason for writing "bamm-c:Enumeration" and not "bamm:Enumeration" as in the "bamm:Property", "bamm:Aspect", or "bamm:Characteristic". 
@@ -153,71 +154,72 @@ This already concludes the basic definition of the Aspect model for the Movement
 
 **Movement.ttl (complete)**
 
-> @prefix : <urn:bamm:com.catenaX:0.0.1#>.
+> @prefix : <<urn:bamm:com.catenaX:0.0.1#>>.
 
-> @prefix bamm: <urn:bamm:io.openmanufacturing:meta-model:1.0.0#>.
+> @prefix bamm: <<urn:bamm:io.openmanufacturing:meta-model:1.0.0#>>.
 
-> @prefix unit: <urn:bamm:io.openmanufacturing:unit:1.0.0#>.
+> @prefix unit: <<urn:bamm:io.openmanufacturing:unit:1.0.0#>>.
 
-> @prefix bamm-c: <urn:bamm:io.openmanufacturing:characteristic:1.0.0#>.
+> @prefix bamm-c: <<urn:bamm:io.openmanufacturing:characteristic:1.0.0#>>.
 
-> @prefix bamm-e: <urn:bamm:io.openmanufacturing:entity:1.0.0#>.
+> @prefix bamm-e: <<urn:bamm:io.openmanufacturing:entity:1.0.0#>>.
 
-> @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+> @prefix xsd: <<http://www.w3.org/2001/XMLSchema#>> .
 
-> @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+> @prefix rdfs: <<http://www.w3.org/2000/01/rdf-schema#>> .
+
 
 >  
-
 > :Movement a bamm:Aspect ;
 
->    bamm:name "Movement" ;
-
->    bamm:preferredName "Movement"@en ;
-
->    bamm:description "Aspect for movement information"@en ;
-
->    bamm:properties ( :isMoving :speedLimitWarning) ;
-
->    bamm:operations ( ) .
-
+> >    bamm:name "Movement" ;
+> >    
+> >    bamm:preferredName "Movement"@en ;
+> >    
+> >    bamm:description "Aspect for movement information"@en ;
+> >    
+> >    bamm:properties ( :isMoving :speedLimitWarning) ;
+> >    
+> >    bamm:operations ( ) .
+>    
 >  
-
+>  
 > :isMoving a bamm:Property ;
 
->    bamm:name "moving" ;
-
->    bamm:preferredName "moving"@en ;
-
->    bamm:description "Flag indicating if the position is changing"@en ;
-
->    bamm:characteristic bamm-c:Boolean .
-
+> >    bamm:name "moving" ;
+> >    
+> >    bamm:preferredName "moving"@en ;
+> >    
+> >    bamm:description "Flag indicating if the position is changing"@en ;
+> >    
+> >    bamm:characteristic bamm-c:Boolean .
+>    
 >  
-
+>  
 >  
 > :speedLimitWarning a bamm:Property ;
 
->    bamm:name "speedLimitWarning" ;
-
->    bamm:preferredName "speedLimitWarning"@en ;
-
->    bamm:description "An indicator for the warning regarding the speed limit"@en ;
-
->    bamm:characteristic :speedLimitWarningCharacteristic .
-
+> >    bamm:name "speedLimitWarning" ;
+> >    
+> >    bamm:preferredName "speedLimitWarning"@en ;
+> >    
+> >    bamm:description "An indicator for the warning regarding the speed limit"@en ;
+> >    
+> >    bamm:characteristic :speedLimitWarningCharacteristic .
+>    
 >  
 >  
-
+>  
 > :speedLimitWarningCharacteristic a bamm-c:Enumeration;   
 
->     bamm:name "speedLimitWarningCharacteristic"@en;
-
->     bamm:description "Possible values for a speed limit warning, with the following meaning: green - under speed limit, yellow - at speed limit, red - over speed limit."@en;
-
->     bamm:dataType xsd:string;
-
->     bamm-c:values ("green" "yellow" "red") .
+> >     bamm:name "speedLimitWarningCharacteristic"@en;
+> > 	
+> >     bamm:description "Possible values for a speed limit warning, with the following meaning: green - under speed limit, yellow - at speed limit, red - over speed limit."@en;
+> > 	
+> >     bamm:dataType xsd:string;
+> > 	
+> >     bamm-c:values ("green" "yellow" "red") .
+> 	
 
 
 
@@ -305,9 +307,9 @@ For the Movement Aspect such a JSON would look like the following:
 
 > {
 
->   "moving" : true,
+>>   "moving" : true,
 
->   "speedLimitWarning" : "green"
+> >  "speedLimitWarning" : "green"
 
 > }
 
