@@ -54,7 +54,7 @@ For the modeling you can use any text editor like for example VS Code, Notepad, 
 
 **Start of Movement.ttl**
 
-> @prefix : <urn:bamm:com.catenax:0.0.1#>.
+> @prefix : <<urn:bamm:com.catenax:0.0.1#>>.
 
 > @prefix bamm: <urn:bamm:io.openmanufacturing:meta-model:1.0.0#>.
 
