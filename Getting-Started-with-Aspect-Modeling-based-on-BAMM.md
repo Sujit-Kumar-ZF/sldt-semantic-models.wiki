@@ -84,7 +84,7 @@ For the modeling you can use any text editor like for example VS Code, Notepad, 
 > >    bamm:operations ( ) .
 
 
-Let's see what is happening here. The Turtle files start with the definition of a couple of prefixes defining shortcuts for several URNs. For instance, :Movement then actually translates urn:bamm:com.catenax:0.0.1#Movement as the : is a placeholder for the actual urn (in our case <urn:bamm.com.catenax:0.0.1#> . This way we can also reference the elements defined in BAMM (prefix bamm , prefix unit, prefix bamm-c, or prefix bamm-e). These prefixes are known and can be resolved by to the tooling around BAMM mentioned below. 
+Let's see what is happening here. The Turtle files start with the definition of a couple of prefixes defining shortcuts for several URNs. For instance, :Movement then actually translates urn:bamm:com.catenax:0.0.1#Movement as the : is a placeholder for the actual urn (in our case <urn:bamm.com.catenax:0.0.1#> . This way we can also reference the elements defined in BAMM (prefix bamm, prefix unit, prefix bamm-c, or prefix bamm-e). These prefixes are known and can be resolved by to the tooling around BAMM mentioned below. 
 
 The definition of the actual Aspect starts in line 9 by stating: ":Movement a bamm:Aspect". This defines that the Movement is an Aspect element defined in BAMM. An Aspect element is the entry point of each aspect model. The next lines adds additional information on the Aspect. For more details on the different fields one can check the [documentation of an Aspect](https://openmanufacturingplatform.github.io/sds-documentation/bamm-specification/snapshot/modeling-guidelines.html) . 
 
@@ -92,7 +92,7 @@ The bamm:name is the name of the aspect and should only contain alphabetic or nu
 
 The fields described so far, exist in all elements defined in BAMM. The fields for bamm:operation and bamm:properties are specific to Aspects.
 
-The operation allows to express that the Aspect can compute an output based on a given input. To limit complexity, our example Movement Aspect does not allow any input from the user of the Aspect and we leave the list in bamn:operations empty here. One example in which we could have defined an operation would be if we extended our aspect implementation with a functionality to send a desired speed to the AGV. It would then be the task of the aspect implementation and thus in the end of the AGV to process this information. Optionally this processing could result in the return value like for example a boolean indicating whether the speed adjustment was performed successfully.  
+The operation allows to express that the Aspect can compute an output based on a given input. To limit complexity, our example Movement Aspect does not allow any input from the user of the Aspect and we leave the list in bamm:operations empty here. One example in which we could have defined an operation would be if we extended our aspect implementation with a functionality to send a desired speed to the AGV. It would then be the task of the aspect implementation and thus in the end of the AGV to process this information. Optionally this processing could result in the return value like for example a boolean indicating whether the speed adjustment was performed successfully.  
 
 The bamm:properties is a list referencing the Properties of the Aspect. In Aspect models, a Property represents a value or in other words, indicates the presence of a data value. The following excerpt shows how we could model the Properties in our use case:
 
