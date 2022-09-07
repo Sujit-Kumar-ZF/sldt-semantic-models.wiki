@@ -14,8 +14,6 @@ To establish a common and inter-operable understanding of the definition in an a
 
 The following guide, first introduces the general process of writing an aspect model based on BAMM based one a simple example use case. In a second step we show how to use the tooling around BAMM to interact with the aspect models. 
 
-For more details on the general modeling approach behind BAMM and Aspects, see [BAMM method documentation, tooling and training](https://confluence.catena-x.net/display/CORE/BAMM+method+documentation%2C+tooling+and+training).
-
 **Use Case**
 
 Let's assume we have an AGV (Autonomous Guided Vehicle) which is moving. This AGV then communicates its movement information to a database from which we can retrieve the current movement state. This database would then be an aspect implementation. For that aspect implementation we now want to develop an aspect model describing the aspect of movement for the AGV. 
@@ -249,7 +247,7 @@ So the full command for importing the file would be:
 
 java -jar bamm-cli-version.jar -i <namespace>/<version>/NameOfAspect.ttl  
 
-The BAMM CLI assumes a specific folder structure for the file system where the aspect model is stored. This structure follows the namespace and the version in the URN of the model elements. In our Movement aspect example the beginning of the URN would be: <urn:com.catenax:0.0.1#> (see line with "@prefix : <urn:com.catenax:0.0.1#>"). The resulting recommended and expected folder structure is then the <namespace>/<version> which leads in our example to the structure com.catenax/0.0.1. For more details on the expected file structure visit the [BAMM CLI documentation](https://openmanufacturingplatform.github.io/sds-documentation/sds-developer-guide/dev-snapshot/tooling-guide/bamm-cli.html#models-directory-structure) or the guide on [reusing model elements across files](https://confluence.catena-x.net/display/CORE/Reusing+Model+Elements). Note, that BAMM CLI may allow folder names other than the namespace, if the imported files does not contain references to custom model elements that are defined in other files.
+The BAMM CLI assumes a specific folder structure for the file system where the aspect model is stored. This structure follows the namespace and the version in the URN of the model elements. In our Movement aspect example the beginning of the URN would be: <urn:com.catenax:0.0.1#> (see line with "@prefix : <urn:com.catenax:0.0.1#>"). The resulting recommended and expected folder structure is then the <namespace>/<version> which leads in our example to the structure com.catenax/0.0.1. For more details on the expected file structure visit the [BAMM CLI documentation](https://openmanufacturingplatform.github.io/sds-documentation/sds-developer-guide/dev-snapshot/tooling-guide/bamm-cli.html#models-directory-structure). Note, that BAMM CLI may allow folder names other than the namespace, if the imported files does not contain references to custom model elements that are defined in other files.
 
 The following screenshot shows, how the folder structure could look like for our example aspect:
 
@@ -320,6 +318,6 @@ For the Movement Aspect such a JSON would look like the following:
 
 Congratulation, if you reached this point of the guide, you managed to create your first aspect model based on BAMM. You can use the presented aspect model as a template for creating your own aspect models.
 
-If you want to propose or create your own aspect model to be used within Catena-X you can open an issue in [this GitHub repository](https://github.com/catenax/BAMMmodels) to get in contact with the modeling community. Feel free to contact [Sven Erik Jeroschewski](https://confluence.catena-x.net/display/~svenerik.jeroschewski@bosch.io) , [Carolin Tröster](https://confluence.catena-x.net/display/~carolin.troester@t-systems.com)  or [Lukas Römer](https://confluence.catena-x.net/display/~lukas.roemer@bosch.io)  if you want to get access rights to that repository.
+If you want to propose or create your own aspect model to be used within Catena-X you can open an issue in [this GitHub repository](https://github.com/catenax/BAMMmodels) to get in contact with the modeling community.
 
 
