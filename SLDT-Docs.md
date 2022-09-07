@@ -36,7 +36,8 @@ Therefore, an Aspect model contains both information about runtime data structur
 To specify an Aspect Model, the BAMM Aspect Meta Model (BAMM) [[bamm](https://openmanufacturingplatform.github.io/sds-bamm-aspect-meta-model/bamm-specification/snapshot/index.html)] is used.
 
 
-Illustration of using BAMM for Digital Twin Modeling
+**Illustration of using BAMM for Digital Twin Modeling**
+
 The models describe so called aspects of a digital twin. A digital twin is a digital representation of a physical asset, which might expose different data and operations. Depending on what a business application is interested in, different values and operations might be relevant, which often can be grouped. Such groupings can be modeled with Aspect models.
 
 An Aspect model describes what data and operations can be accessed. An aspect model is instantiated for a concrete digital twin (cf represents a concrete physical asset) and will provide you with the specified properties and operations.
@@ -62,7 +63,8 @@ In this example the digital twin would provide the business application with the
 
 
 
- Presentation
+
+[digitalTwin.pptx](https://github.com/Sujit-Kumar-ZF/sldt-semantic-models/files/9503935/digitalTwin.pptx)
 
 
 
@@ -71,53 +73,59 @@ In this example the digital twin would provide the business application with the
 The interaction with the digital twin looks like in the following UML sequence diagram.
 
 
+![image](https://user-images.githubusercontent.com/105782625/188822403-bfdcde5d-7dba-4a66-ba2a-3f62d92979f8.png)
 
 
 
 Conversely – but not illustrated in the picture above –  an aspect can also describe operations of a digital twin. In that case a business application would not request data from an Aspect-implementing web service but rather call an operation to trigger some behavior of the digital twin. An example, but not related to the example from the actual CE use case above,  an aspect could provide an operation to move a robot arm to a certain position in space.
 
-General Remarks to BAMM
+**_General Remarks to BAMM_**
+
 BAMM is specified by the Open Manufacturing Platform. the BAMM Specification can be found [here](https://openmanufacturingplatform.github.io/sds-bamm-aspect-meta-model/bamm-specification/snapshot/index.html). The specification contains also an introduction to the modeling elements of BAMM. For an introduction of the model elements and its use, please have a look [here](https://openmanufacturingplatform.github.io/sds-bamm-aspect-meta-model/bamm-specification/snapshot/modeling-guidelines.html). The general structure of a BAMM model is, that it defines one Aspect of a digital twin, which exposes one or more properties, whose data type and semantics are specified with a Characteristic. A Characteristic can be reused among properties. For details please have a look into the specification and the modeling guide for an in depth explanation of the modeling elements.
 
 The Meta Model is specified using the Resource Description Format (RDF, [[rdf11]](https://openmanufacturingplatform.github.io/sds-bamm-aspect-meta-model/bamm-specification/snapshot/appendix/appendix.html#rdf11)) and the Terse RDF Triple Language syntax (TTL, [[turtle]](https://openmanufacturingplatform.github.io/sds-bamm-aspect-meta-model/bamm-specification/snapshot/appendix/appendix.html#turtle)), together with validation rules in the Shapes Constraint Language (SHACL, [[shacl]](https://openmanufacturingplatform.github.io/sds-bamm-aspect-meta-model/bamm-specification/snapshot/appendix/appendix.html#shacl)). Aspect models are likewise specified in RDF/Turtle, following BAMM semantics [[bamm](https://openmanufacturingplatform.github.io/sds-bamm-aspect-meta-model/bamm-specification/snapshot/index.html)]. 
 
 Based on the Meta Model an SDK is provided by the Open Manufacturing Platform, which can be used to realize digital twins and their aspect implementations. The SDK can be found [here](https://github.com/OpenManufacturingPlatform/sds-sdk). 
 
-Modeling Approach
+**Modeling Approach**
+
 The modeling of Aspects of Digital Twins most likely will happen in the broader context of an digitalization effort, which implies that basically two approaches – top-down or bottom-up – to identify and model Aspects are possible. In the top-down modeling process, you start with the idea for an Aspect model but have no prior data model (e.g. JSON structure). In the bottom-up modeling process, you start with an existing data model, i.e. you already have a REST service and you want that the data provided by an aspect matches an existing JSON structure.
 
 Generally, the top-down should be preferred as it usually yields better structured models that do not make concessions towards an already existing implementation and by that better reflect the actual domain.
 
-Top-Down Approach
-Collect and understand the data that needs to be contained in Aspects
-Questions to be answered: Is it relevant? How is it going to be used?
-Avoid bloating models with Properties or other structure that "might be needed at some point". Model evolution should be preferred over adding a lot of structure upfront.
-Consider creating a rough (informal) domain model draft or concept map to validate a shared understanding with the expert(s)
-Separate data into Aspects to maximize [cohesion](https://en.wikipedia.org/wiki/Cohesion_(computer_science)) and reusability
-There is no single "correct" way to separate data into Aspects, but one rule of thumb is to put those Properties together into one Aspect model that most likely are going to be queried together at runtime
-Decide on the meta data of the model
-Pick a descriptive but concise model name
-Pick a version for the model. If this is the first version, start with 1.0.0
-Pick a namespace for the model
-Analyze each designated Property in your model draft
-Give the Property a speaking name.
-Can a predefined [Characteristic instance](https://openmanufacturingplatform.github.io/sds-bamm-aspect-meta-model/bamm-specification/v1.0.0/characteristics.html#characteristics-instances) be used for the Property, or one of the predefined [Characteristics classes](https://openmanufacturingplatform.github.io/sds-bamm-aspect-meta-model/bamm-specification/v1.0.0/characteristics.html#characteristics-classes) be instantiated?
-It is always preferable to use something that is already there. It makes the model easier to understand and the resulting Aspect easier to use. For example, the SDK might already offer some convenience for Characteristic instances in implementations and solutions.
-Add [Constraints](https://openmanufacturingplatform.github.io/sds-bamm-aspect-meta-model/bamm-specification/v1.0.0/characteristics.html#constraints) to the Characteristic as necessary.
-Complete the model
-Define example values where it makes sense
-Add proper descriptions and preferred names, at least in English
-Check names and descriptions for typos and grammar mistakes
-Bottom-Up-Approach
+Top-Down Approach:
+
+1. Collect and understand the data that needs to be contained in Aspects
+> a. Questions to be answered: Is it relevant? How is it going to be used?
+> b. Avoid bloating models with Properties or other structure that "might be needed at some point". Model evolution should be preferred over adding a lot of structure upfront.
+> c. Consider creating a rough (informal) domain model draft or concept map to validate a shared understanding with the expert(s)
+2. Separate data into Aspects to maximize [cohesion](https://en.wikipedia.org/wiki/Cohesion_(computer_science)) and reusability
+> a. There is no single "correct" way to separate data into Aspects, but one rule of thumb is to put those Properties together into one Aspect model that most likely are going to be queried together at runtime
+3. Decide on the meta data of the model
+> a. Pick a descriptive but concise model name
+> b. Pick a version for the model. If this is the first version, start with 1.0.0
+> c. Pick a namespace for the model
+4. Analyze each designated Property in your model draft
+> a. Give the Property a speaking name.
+> b. Can a predefined [Characteristic instance](https://openmanufacturingplatform.github.io/sds-bamm-aspect-meta-model/bamm-specification/v1.0.0/characteristics.html#characteristics-instances) be used for the Property, or one of the predefined [Characteristics classes](https://openmanufacturingplatform.github.io/sds-bamm-aspect-meta-model/bamm-specification/v1.0.0/characteristics.html#characteristics-classes) be instantiated?
+> c. It is always preferable to use something that is already there. It makes the model easier to understand and the resulting Aspect easier to use. For example, the SDK might already offer some convenience for Characteristic instances in implementations and solutions.
+5. Add [Constraints](https://openmanufacturingplatform.github.io/sds-bamm-aspect-meta-model/bamm-specification/v1.0.0/characteristics.html#constraints) to the Characteristic as necessary.
+6. Complete the model
+> a. Define example values where it makes sense
+> b. Add proper descriptions and preferred names, at least in English
+> c. Check names and descriptions for typos and grammar mistakes
+
+Bottom-Up-Approach:
+
 In the bottom-up modeling process, you start with an existing data model, i.e. you already have a REST service and you want the payload structure that follows the Aspect model to match the existing JSON structure. This might be necessary when you want to make the existing service a valid Aspect but can not or want not change its data structure.
 
 The existing data structure replaces the model draft as compared to the top-down modeling process.
 
-Enter step 3 from the top-down modeling process
+1. Enter step 3 from the top-down modeling process
 
-When defining a Property, you should use the name of the existing corresponding key in the data structure to allow for a one to one mapping between Aspect model and JSON structure.
+2. When defining a Property, you should use the name of the existing corresponding key in the data structure to allow for a one to one mapping between Aspect model and JSON structure.
 
-Make sure that the resulting Aspect-model yields the same JSON document structure as the son-document initially used to model the Aspect model.
+3. Make sure that the resulting Aspect-model yields the same JSON document structure as the son-document initially used to model the Aspect model.
 
 Note: When building an Aspect model to match an existing data structure, there may be mismatches in the defined value spaces of the Characteristics used in the model and the runtime data provided by the Aspect. For example, you might want to define a Property timestamp and use the existing [Timestamp](https://openmanufacturingplatform.github.io/sds-bamm-aspect-meta-model/bamm-specification/v1.0.0/characteristics.html#timestamp-characteristic) Characteristic, but the existing data model expects numeric values (i.e. [numbers of seconds](https://en.wikipedia.org/wiki/Unix_time)), while the Timestamp Characteristic has a dataType of xsd:dateTime which in turn expects values such as "2000-01-01T14:23:00". Mismatches like this can either be resolved in the model (i.e. do not use the Timestamp Characteristic) or in the Aspect implementation (e.g. by on-the-fly conversion of values). Either way, the provided runtime value must match the Characteristic of the Property in the model.
 
