@@ -55,31 +55,19 @@ For the modeling you can use any text editor like for example VS Code, Notepad, 
 **Start of Movement.ttl**
 
 > @prefix : <<urn:bamm:com.catenax:0.0.1#>>.
-
-> @prefix bamm: <urn:bamm:io.openmanufacturing:meta-model:1.0.0#>.
-
-> @prefix unit: <urn:bamm:io.openmanufacturing:unit:1.0.0#>.
-
-> @prefix bamm-c: <urn:bamm:io.openmanufacturing:characteristic:1.0.0#>.
-
-> @prefix bamm-e: <urn:bamm:io.openmanufacturing:entity:1.0.0#>.
-
-> @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-
-> @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-
+> @prefix bamm: <<urn:bamm:io.openmanufacturing:meta-model:1.0.0#>>.
+> @prefix unit: <<urn:bamm:io.openmanufacturing:unit:1.0.0#>>.
+> @prefix bamm-c: <<urn:bamm:io.openmanufacturing:characteristic:1.0.0#>>.
+> @prefix bamm-e: <<urn:bamm:io.openmanufacturing:entity:1.0.0#>>.
+> @prefix xsd: <<http://www.w3.org/2001/XMLSchema#>> .
+> @prefix rdfs: <<http://www.w3.org/2000/01/rdf-schema#>> .
 >  
 > :Movement a bamm:Aspect ;
-
->    bamm:name "Movement" ;
-
->    bamm:preferredName "Movement"@en ;
-
->    bamm:description "Aspect for movement information"@en ;
-
->    bamm:properties ( :isMoving :speedLimitWarning) ;
-
->    bamm:operations ( ) .
+> >    bamm:name "Movement" ;
+> >    bamm:preferredName "Movement"@en ;
+> >    bamm:description "Aspect for movement information"@en ;
+> >    bamm:properties ( :isMoving :speedLimitWarning) ;
+> >    bamm:operations ( ) .
 
 
 Let's see what is happening here. The Turtle files start with the definition of a couple of prefixes defining shortcuts for several URNs. For instance, :Movement then actually translates urn:bamm:com.catenax:0.0.1#Movement as the : is a placeholder for the actual urn (in our case <urn:bamm.com.catenax:0.0.1#> . This way we can also reference the elements defined in BAMM (prefix bamm , prefix unit, prefix bamm-c, or prefix bamm-e). These prefixes are known and can be resolved by to the tooling around BAMM mentioned below. 
