@@ -23,9 +23,9 @@ Let's assume we have an AGV (Autonomous Guided Vehicle) which is moving. This AG
 Our domain expert gave us the following JSON data for the data returned by the aspect implementation (database):
 
 > {
-    "moving" : true,
-    "speedLimitWarning" : "green"
-  }
+>   "moving" : true,
+>   "speedLimitWarning" : "green"
+> }
 
 In addition, we get the following information: 
 
