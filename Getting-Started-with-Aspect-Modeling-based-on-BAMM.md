@@ -99,26 +99,28 @@ The bamm:properties is a list referencing the Properties of the Aspect. In Aspec
 
 > :isMoving a bamm:Property ;
 
->    bamm:name "moving" ;
-
->    bamm:preferredName "moving"@en ;
-
->    bamm:description "Flag indicating if the position is changing"@en ;
-
->    bamm:characteristic bamm-c:Boolean .
-
+> >    bamm:name "moving" ;
+> >    
+> >    bamm:preferredName "moving"@en ;
+> >    
+> >    bamm:description "Flag indicating if the position is changing"@en ;
+> >    
+> >    bamm:characteristic bamm-c:Boolean .
+>    
+>  
 >  
 >  
 > :speedLimitWarning a bamm:Property ;
 
->    bamm:name "speedLimitWarning" ;
-
->    bamm:preferredName "speedLimitWarning"@en ;
-
->    bamm:description "An indicator for the warning regarding the speed limit"@en ;
-
->    bamm:characteristic :speedLimitWarningCharacteristic .
-
+> >    bamm:name "speedLimitWarning" ;
+> >    
+> >    bamm:preferredName "speedLimitWarning"@en ;
+> >    
+> >    bamm:description "An indicator for the warning regarding the speed limit"@en ;
+> >    
+> >    bamm:characteristic :speedLimitWarningCharacteristic .
+>    
+>    
 
 As we can see in the excerpt, the structure for defining a Property has many similarities to the definition of the Aspect element and does again include the fields bamm:name, bamm:preferredName, bamm:description, bamm:characteristic . Note, that the entries for bamm:name match the names of the fields in the initial JSON file. 
 
