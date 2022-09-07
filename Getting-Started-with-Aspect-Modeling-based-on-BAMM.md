@@ -294,7 +294,7 @@ It is also possible to generate HTML documentation for the Aspect model. This ma
 
 java -jar bamm-cli-version.jar -i <namespace>/<version>/NameOfAspect.ttl  -html 
 
-In the default configuration, the BAMM CLI uses a style that is influenced by the Open Manufacturing Platform since the BAMM CLI is maintained in the scope of that organization. However, it is possible to use a custom style to adapt to the use case by adding the option -hccf ( --html-custom-css-file) to specify an alternative CSS file for the styling. For Catena-X we already created [a CSS file](https://github.com/catenax/tractusx/blob/main/semantics/src/main/resources/catena-template.css) that applies the logo and coloring scheme to the generated HTML documentation. 
+In the default configuration, the BAMM CLI uses a style that is influenced by the Open Manufacturing Platform since the BAMM CLI is maintained in the scope of that organization. However, it is possible to use a custom style to adapt to the use case by adding the option -hccf ( --html-custom-css-file) to specify an alternative CSS file for the styling. For Catena-X we already created [a CSS file](https://github.com/catenax/tractusx/blob/main/semantics/semantic-hub/src/main/resources/catena-template.css) that applies the logo and coloring scheme to the generated HTML documentation. 
 
 In general, we advise using "self-contained" CSS files which do not reference external files. In the given examples, we achieved this by adding the logos directly to the CSS files as a base64 encoded block.  
 
