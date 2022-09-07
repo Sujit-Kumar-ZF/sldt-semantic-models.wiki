@@ -242,6 +242,7 @@ For the Movement Aspect such a JSON would look like the following:
 >   "speedLimitWarning" : "green"
 > }
 
+
 **Wrap Up**
 
 Congratulation, if you reached this point of the guide, you managed to create your first aspect model based on BAMM. You can use the presented aspect model as a template for creating your own aspect models.
