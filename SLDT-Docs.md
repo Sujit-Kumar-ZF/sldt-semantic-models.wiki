@@ -13,7 +13,7 @@
 
 *** DOCUMENTATION START ***
 
-BAMM method documentation, tool and training
+**BAMM method documentation, tool and training**
 
 Slide Set: BAMM Introduction
 
@@ -21,8 +21,10 @@ Slide Set: BAMM Introduction
 [BAMM-Modeling-Catena-X.pptx](https://github.com/Sujit-Kumar-ZF/sldt-semantic-models/files/9503898/BAMM-Modeling-Catena-X.pptx)
 
 
-BAMM Modeling methodology Digital Twins
-Introduction
+**BAMM Modeling methodology Digital Twins**
+
+**Introduction**
+
 A [Digital Twin](https://confluence.catena-x.net/pages/viewpage.action?pageId=10389749) System forms the basis for comprehensive digitization of production and logistics by gradually creating consistent data homogeneity and interoperability.
 
 
