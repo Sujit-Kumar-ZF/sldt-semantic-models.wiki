@@ -97,23 +97,37 @@ Top-Down Approach:
 
 1. Collect and understand the data that needs to be contained in Aspects
 > a. Questions to be answered: Is it relevant? How is it going to be used?
+
 > b. Avoid bloating models with Properties or other structure that "might be needed at some point". Model evolution should be preferred over adding a lot of structure upfront.
+
 > c. Consider creating a rough (informal) domain model draft or concept map to validate a shared understanding with the expert(s)
+
 2. Separate data into Aspects to maximize [cohesion](https://en.wikipedia.org/wiki/Cohesion_(computer_science)) and reusability
 > a. There is no single "correct" way to separate data into Aspects, but one rule of thumb is to put those Properties together into one Aspect model that most likely are going to be queried together at runtime
+
 3. Decide on the meta data of the model
 > a. Pick a descriptive but concise model name
+
 > b. Pick a version for the model. If this is the first version, start with 1.0.0
+
 > c. Pick a namespace for the model
+
 4. Analyze each designated Property in your model draft
 > a. Give the Property a speaking name.
+
 > b. Can a predefined [Characteristic instance](https://openmanufacturingplatform.github.io/sds-bamm-aspect-meta-model/bamm-specification/v1.0.0/characteristics.html#characteristics-instances) be used for the Property, or one of the predefined [Characteristics classes](https://openmanufacturingplatform.github.io/sds-bamm-aspect-meta-model/bamm-specification/v1.0.0/characteristics.html#characteristics-classes) be instantiated?
+
 > c. It is always preferable to use something that is already there. It makes the model easier to understand and the resulting Aspect easier to use. For example, the SDK might already offer some convenience for Characteristic instances in implementations and solutions.
+
 5. Add [Constraints](https://openmanufacturingplatform.github.io/sds-bamm-aspect-meta-model/bamm-specification/v1.0.0/characteristics.html#constraints) to the Characteristic as necessary.
+
 6. Complete the model
 > a. Define example values where it makes sense
+
 > b. Add proper descriptions and preferred names, at least in English
+
 > c. Check names and descriptions for typos and grammar mistakes
+
 
 Bottom-Up-Approach:
 
