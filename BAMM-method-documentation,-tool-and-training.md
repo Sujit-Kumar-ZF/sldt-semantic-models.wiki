@@ -10,7 +10,7 @@ Slide Set: BAMM Introduction
 
 **Introduction**
 
-A [Digital Twin](https://confluence.catena-x.net/pages/viewpage.action?pageId=10389749) System forms the basis for comprehensive digitization of production and logistics by gradually creating consistent data homogeneity and interoperability.
+A Digital Twin System forms the basis for comprehensive digitization of production and logistics by gradually creating consistent data homogeneity and interoperability.
 
 
 ![image](https://user-images.githubusercontent.com/105782625/188820652-cdeacad3-8a63-41ce-888d-0041c87f1a39.png)
@@ -29,9 +29,9 @@ The models describe so called aspects of a digital twin. A digital twin is a dig
 
 An Aspect model describes what data and operations can be accessed. An aspect model is instantiated for a concrete digital twin (cf represents a concrete physical asset) and will provide you with the specified properties and operations.
 
-An example: As a physical asset you have a concrete gearbox. For the gearbox a digital twin is defined which in our case consists of the two aspects [Material](https://confluence.catena-x.net/display/CXM/Aspect+Material+for+Circular+Economy) and [ProductDescription](https://confluence.catena-x.net/display/CXM/Aspect+Product+Description+for+Circular+Economy). 
+An example: As a physical asset you have a concrete gearbox. For the gearbox a digital twin is defined which in our case consists of the two aspects Material and ProductDescription. 
 
-The actual implementiation of these Aspects is done via – for example – a web-service which provides the actual data for the aspect of the specific gearbox. So with the Aspect model we express the structure and semantics of the data coming from that data source. The APIs of the two web services for both aspects could look like the following (generated with the OMP BAMM SDK)
+The actual implementation of these Aspects is done via – for example – a web-service which provides the actual data for the aspect of the specific gearbox. So with the Aspect model we express the structure and semantics of the data coming from that data source. The APIs of the two web services for both aspects could look like the following (generated with the OMP BAMM SDK)
 
 
 
