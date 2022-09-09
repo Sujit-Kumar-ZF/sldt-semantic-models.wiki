@@ -318,6 +318,6 @@ For the Movement Aspect such a JSON would look like the following:
 
 Congratulation, if you reached this point of the guide, you managed to create your first aspect model based on BAMM. You can use the presented aspect model as a template for creating your own aspect models.
 
-If you want to propose or create your own aspect model to be used within Catena-X you can open an issue in [this GitHub repository](https://github.com/catenax/BAMMmodels) to get in contact with the modeling community.
+If you want to propose or create your own aspect model to be used within Catena-X you can open an issue in [this GitHub repository](https://github.com/eclipse-tractusx/sldt-semantic-models) to get in contact with the modeling community.
 
 
