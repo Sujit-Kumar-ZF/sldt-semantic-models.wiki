@@ -1,9 +1,6 @@
 **BAMM method documentation, tool and training**
 
-Slide Set: BAMM Introduction
-
-
-[BAMM-Modeling-Catena-X.pptx](https://github.com/Sujit-Kumar-ZF/sldt-semantic-models/files/9503898/BAMM-Modeling-Catena-X.pptx)
+For general introduction to BAMM refer the official website of [Open Manufacturing Platform] (https://openmanufacturingplatform.github.io/sds-documentation/bamm-specification/snapshot/index.html)
 
 
 **BAMM Modeling methodology Digital Twins**
