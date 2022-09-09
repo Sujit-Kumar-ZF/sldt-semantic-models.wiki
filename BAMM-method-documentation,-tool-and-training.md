@@ -48,7 +48,7 @@ In this example the digital twin would provide the business application with the
 
 
 
-[digitalTwin.pptx](https://github.com/Sujit-Kumar-ZF/sldt-semantic-models/files/9503935/digitalTwin.pptx)
+![image](https://user-images.githubusercontent.com/105782625/189339059-06162b64-4828-4cd6-82fc-8d72855f34d2.png)
 
 
 
