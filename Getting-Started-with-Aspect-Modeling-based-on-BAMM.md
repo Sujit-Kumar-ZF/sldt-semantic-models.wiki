@@ -46,7 +46,7 @@ As explained above, we want to come up with the aspect model for the Movement As
 The aspect models that we are going to write, are based on the elements defined in the [BAMM Aspect Meta Model](https://openmanufacturingplatform.github.io/sds-documentation/bamm-specification/snapshot/meta-model-elements.html) . For this guide no prior knowledge of BAMM and its elements is required as the intention of this guide is to introduce the most relevant concepts and elements defined in BAMM. However, if you want to know more details, we recommend that you consult the [BAMM documentation](https://openmanufacturingplatform.github.io/sds-documentation/bamm-specification/snapshot/meta-model-elements.html). The following graphic gives an overview of the main elements in BAMM:
 
 
-![image](https://user-images.githubusercontent.com/105782625/188897083-b8f4acf6-66e7-45f7-bd4f-5fe5084b7355.png)
+![image](https://openmanufacturingplatform.github.io/sds-documentation/bamm-specification/snapshot/_images/aspect-meta-model.svg)
 
 
 **Modeling**
